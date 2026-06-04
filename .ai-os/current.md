@@ -6,7 +6,7 @@ canonical_state: bootstrap
 active_sprint: v0.1.0-starter
 active_project: ev-calculator
 active_issue: EV-011
-gate_state: pending
+gate_state: gate_passed
 next_action: EV-011 실행 준비
 failure_context: no-prior-failure
 handoff_context: first-session
