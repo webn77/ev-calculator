@@ -30,7 +30,8 @@ Next action: 이동원님이 DEPLOY.md 절차로 Vercel 실배포 → 스모크 
 
 ## 🔴 미결 / 후속
 
-- **EV-011 실배포**: DEPLOY.md 절차(GitHub push → Vercel 연결 → 환경변수 → Deploy → 스모크). 계정·공개게시는 사용자 직접.
+- **GitHub push 완료(2026-06-05)**: github.com/webn77/ev-calculator (PUBLIC, main, commit 34b2c79). origin이 POKit2 starter → 이 repo로 변경됨. gh 계정 webn77로 push(자격증명 헬퍼 `gh auth git-credential`).
+- **EV-011 실배포(남음)**: Vercel 연결만 하면 됨. vercel.com 로그인 → webn77/ev-calculator import → 환경변수(VITE_SUPABASE_URL·VITE_SUPABASE_ANON_KEY, 로컬 .env에 있음) → Deploy. DEPLOY.md 참고. 계정·배포클릭은 사용자 직접.
 - **외제차 데이터**: 수입 전기승용 누락(국산+테슬라만). 별도 세션에서 수집 중(사용자).
 - **완속 단가**: electricity_rates 완속 294.3원=공공충전 요금, 집충전(한전~150원)과 불일치 — 미결.
 - EV-010(챗봇)·EV-002(연료프록시)·EV-012(인증·저장)·EV-013(백오피스): 미착수.
