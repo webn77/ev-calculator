@@ -1,0 +1,37 @@
+{
+  "province": "서울특별시",
+  "city": null,
+  "passenger_local_ratio": 0.3,
+  "freight": [
+    {
+      "ev_model_id": 103,
+      "local_manwon": 360
+    },
+    {
+      "ev_model_id": 104,
+      "local_manwon": 290
+    },
+    {
+      "ev_model_id": 110,
+      "local_manwon": 400
+    },
+    {
+      "ev_model_id": 111,
+      "local_manwon": 450
+    },
+    {
+      "ev_model_id": 114,
+      "local_manwon": 360
+    },
+    {
+      "ev_model_id": 115,
+      "local_manwon": 410
+    }
+  ],
+  "bus": [
+    {
+      "ev_model_id": 230,
+      "local_manwon": 2997
+    }
+  ]
+}

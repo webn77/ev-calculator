@@ -1,0 +1,333 @@
+{
+  "province": "광주광역시",
+  "city": null,
+  "passenger_local_ratio": 0.3,
+  "freight": [
+    {
+      "ev_model_id": 101,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 102,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 103,
+      "local_manwon": 290
+    },
+    {
+      "ev_model_id": 104,
+      "local_manwon": 234
+    },
+    {
+      "ev_model_id": 105,
+      "local_manwon": 234
+    },
+    {
+      "ev_model_id": 106,
+      "local_manwon": 234
+    },
+    {
+      "ev_model_id": 107,
+      "local_manwon": 234
+    },
+    {
+      "ev_model_id": 108,
+      "local_manwon": 234
+    },
+    {
+      "ev_model_id": 109,
+      "local_manwon": 234
+    },
+    {
+      "ev_model_id": 110,
+      "local_manwon": 360
+    },
+    {
+      "ev_model_id": 111,
+      "local_manwon": 435
+    },
+    {
+      "ev_model_id": 112,
+      "local_manwon": 330
+    },
+    {
+      "ev_model_id": 113,
+      "local_manwon": 360
+    },
+    {
+      "ev_model_id": 114,
+      "local_manwon": 300
+    },
+    {
+      "ev_model_id": 115,
+      "local_manwon": 351
+    },
+    {
+      "ev_model_id": 116,
+      "local_manwon": 351
+    },
+    {
+      "ev_model_id": 117,
+      "local_manwon": 351
+    },
+    {
+      "ev_model_id": 118,
+      "local_manwon": 246
+    },
+    {
+      "ev_model_id": 119,
+      "local_manwon": 246
+    },
+    {
+      "ev_model_id": 120,
+      "local_manwon": 246
+    },
+    {
+      "ev_model_id": 121,
+      "local_manwon": 246
+    },
+    {
+      "ev_model_id": 122,
+      "local_manwon": 246
+    },
+    {
+      "ev_model_id": 123,
+      "local_manwon": 246
+    },
+    {
+      "ev_model_id": 124,
+      "local_manwon": 246
+    },
+    {
+      "ev_model_id": 125,
+      "local_manwon": 246
+    },
+    {
+      "ev_model_id": 126,
+      "local_manwon": 246
+    },
+    {
+      "ev_model_id": 127,
+      "local_manwon": 345
+    },
+    {
+      "ev_model_id": 128,
+      "local_manwon": 300
+    },
+    {
+      "ev_model_id": 129,
+      "local_manwon": 300
+    },
+    {
+      "ev_model_id": 130,
+      "local_manwon": 345
+    },
+    {
+      "ev_model_id": 131,
+      "local_manwon": 345
+    },
+    {
+      "ev_model_id": 132,
+      "local_manwon": 300
+    },
+    {
+      "ev_model_id": 133,
+      "local_manwon": 355
+    },
+    {
+      "ev_model_id": 134,
+      "local_manwon": 346
+    },
+    {
+      "ev_model_id": 135,
+      "local_manwon": 435
+    },
+    {
+      "ev_model_id": 136,
+      "local_manwon": 330
+    },
+    {
+      "ev_model_id": 137,
+      "local_manwon": 435
+    },
+    {
+      "ev_model_id": 138,
+      "local_manwon": 244
+    },
+    {
+      "ev_model_id": 139,
+      "local_manwon": 360
+    },
+    {
+      "ev_model_id": 140,
+      "local_manwon": 94
+    },
+    {
+      "ev_model_id": 141,
+      "local_manwon": 93
+    },
+    {
+      "ev_model_id": 142,
+      "local_manwon": 104
+    },
+    {
+      "ev_model_id": 143,
+      "local_manwon": 106
+    },
+    {
+      "ev_model_id": 144,
+      "local_manwon": 103
+    },
+    {
+      "ev_model_id": 145,
+      "local_manwon": 191
+    },
+    {
+      "ev_model_id": 146,
+      "local_manwon": 185
+    }
+  ],
+  "bus": [
+    {
+      "ev_model_id": 201,
+      "local_manwon": 441
+    },
+    {
+      "ev_model_id": 202,
+      "local_manwon": 880
+    },
+    {
+      "ev_model_id": 203,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 204,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 205,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 206,
+      "local_manwon": 2078
+    },
+    {
+      "ev_model_id": 207,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 208,
+      "local_manwon": 1455
+    },
+    {
+      "ev_model_id": 209,
+      "local_manwon": 2479
+    },
+    {
+      "ev_model_id": 210,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 211,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 212,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 213,
+      "local_manwon": 1500
+    },
+    {
+      "ev_model_id": 214,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 215,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 216,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 217,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 218,
+      "local_manwon": 2336
+    },
+    {
+      "ev_model_id": 219,
+      "local_manwon": 1500
+    },
+    {
+      "ev_model_id": 220,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 221,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 222,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 223,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 224,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 225,
+      "local_manwon": 1213
+    },
+    {
+      "ev_model_id": 226,
+      "local_manwon": 1161
+    },
+    {
+      "ev_model_id": 227,
+      "local_manwon": 450
+    },
+    {
+      "ev_model_id": 228,
+      "local_manwon": 450
+    },
+    {
+      "ev_model_id": 229,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 230,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 231,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 232,
+      "local_manwon": 0
+    },
+    {
+      "ev_model_id": 233,
+      "local_manwon": 1500
+    },
+    {
+      "ev_model_id": 234,
+      "local_manwon": 1500
+    },
+    {
+      "ev_model_id": 235,
+      "local_manwon": 2493
+    }
+  ]
+}

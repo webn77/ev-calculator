@@ -3,8 +3,24 @@ ai-os
 /.ai-os/runs
 node_modules/
 package-lock.json
+
+# 빌드 산출물
+dist/
+dist-ssr/
+*.local
+.vite/
+*.tsbuildinfo
 release/*/
 .claude/worktrees/
 .claude/settings.local.json
 .modu-harness/
 .pokit/
+
+# 환경변수 (실제 키 — 커밋 금지, .env.example만 커밋)
+.env
+.env.local
+.env.*.local
+
+# 임시 작업 파일 (데이터 생성 스크립트·로그 추출)
+scratch/
+scratch_log_extract.txt

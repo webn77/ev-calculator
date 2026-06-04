@@ -4,13 +4,13 @@ contract_version: 0.1.0
 starter_version: 0.1.0
 canonical_state: bootstrap
 active_sprint: v0.1.0-starter
-active_project: common
-active_issue: null
-gate_state: idle
-next_action: Create the first common issue with node scripts/pokit-issue-create.mjs --title <title>
+active_project: ev-calculator
+active_issue: EV-011
+gate_state: pending
+next_action: EV-011 실행 준비
 failure_context: no-prior-failure
 handoff_context: first-session
-updated_at: 2026-05-19
+updated_at: 2026-06-04
 ---
 
 # Current Work Surface
@@ -36,6 +36,13 @@ Read this before durable work, file edits, verification, or gate claims.
 9. `.ai-os/standards/artifact-standard.md`
 10. `.ai-os/standards/writing-style.md`
 11. `.ai-os/projects.yaml`
+12. `projects/ev-calculator/issues/EV-005.md`
+13. `projects/ev-calculator/issues/EV-006.md`
+14. `projects/ev-calculator/issues/EV-007.md`
+15. `projects/ev-calculator/issues/EV-008.md`
+16. `projects/ev-calculator/issues/EV-009.md`
+17. `projects/ev-calculator/issues/EV-014.md`
+18. `projects/ev-calculator/issues/EV-011.md`
 
 ## Rule
 
