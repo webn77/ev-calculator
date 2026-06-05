@@ -17,13 +17,13 @@ import {
   isStep1Valid,
   isStep2Valid,
   isStep3Valid,
-  VEHICLE_CATEGORIES,
   type EvModel,
   type Step1Inputs,
   type Step2Inputs,
   type Step3Inputs,
-  type VehicleCategory,
 } from '../features/calculator/model'
+import { useEvModels } from '../features/calculator/useEvModels'
+import { parseShareState } from '../features/calculator/shareState'
 
 /**
  * 손익 계산기 4단계 위저드 호스트.
@@ -39,22 +39,29 @@ export default function CalculatorPage() {
   const [evModel, setEvModel] = useState<EvModel | null>(null)
   const topRef = useRef<HTMLDivElement>(null)
   const [searchParams] = useSearchParams()
+  const { models: categoryModels } = useEvModels(step2.category)
 
-  // 추천(EV-016)에서 "이 차로 계산하기"로 들어오면 차종·모델을 STEP2에 미리 채운다.
-  // 사용자는 STEP1(현재차량)부터 입력하고, STEP2에 도달하면 추천 차량이 이미 선택돼 있다.
+  // 공유 링크(EV-015) 또는 추천 프리셀렉트(EV-016)로 들어오면 URL에서 계산 상태를 복원한다.
+  // full(=결과 재현 가능)이면 STEP4로 바로 점프, 아니면 STEP2 프리셀렉트만 하고 STEP1부터 시작.
   useEffect(() => {
-    const modelIdStr = searchParams.get('modelId')
-    const categoryStr = searchParams.get('category')
-    if (!modelIdStr) return
-    const modelId = Number(modelIdStr)
-    if (!Number.isFinite(modelId)) return
-    const category = (VEHICLE_CATEGORIES as string[]).includes(categoryStr ?? '')
-      ? (categoryStr as VehicleCategory)
-      : 'passenger'
-    setStep2({ category, selectedModelId: modelId, manualMsrpManwon: 0 })
+    const restore = parseShareState(searchParams)
+    if (!restore) return
+    setStep1(restore.step1)
+    setStep2(restore.step2)
+    setStep3(restore.step3)
+    if (restore.full) setStep(4)
     // 마운트 시 1회만.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
+
+  // 선택된 모델 id로 EvModel을 해석한다.
+  // 공유 복원·프리셀렉트로 STEP2를 거치지 않고 결과로 점프해도 모델이 채워지도록 한다.
+  useEffect(() => {
+    if (step2.selectedModelId == null) return
+    if (evModel && evModel.id === step2.selectedModelId) return
+    const found = categoryModels.find((m) => m.id === step2.selectedModelId)
+    if (found) setEvModel(found)
+  }, [categoryModels, step2.selectedModelId, evModel])
 
   // 스텝 전환 시 스크롤을 맨 위로 리셋(화면이 위아래로 튀는 현상 방지).
   // 문서·내부 스크롤 컨테이너 양쪽을 모두 리셋해 어떤 레이아웃에서도 동작하게 한다.

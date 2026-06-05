@@ -112,7 +112,7 @@ export default function RecommendResult({ results, category, regionLabel, onRest
           </div>
 
           <Link
-            to={`/calculator?category=${category}&modelId=${r.model.id}`}
+            to={`/calculator?cat=${category}&mid=${r.model.id}`}
             className="mt-3 inline-flex w-full items-center justify-center gap-1 rounded-xl bg-brand-600 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-700"
           >
             이 차로 계산하기

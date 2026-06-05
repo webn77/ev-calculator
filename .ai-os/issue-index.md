@@ -18,5 +18,6 @@
 | EV-014 | ev-calculator | 입력 폼 UX 폴리시 (placeholder·숫자입력·필수안내) | pending | `projects/ev-calculator/issues/EV-014.md` |
 | EV-015 | ev-calculator | 손익계산기 결과 공유하기 (링크 + 네이티브 공유) | pending | `projects/ev-calculator/issues/EV-015.md` |
 | EV-016 | ev-calculator | 지역 보조금 기반 대화형 전기차 추천 | done | `projects/ev-calculator/issues/EV-016.md` |
-| EV-017 | ev-calculator | 가까운 충전소 찾기(카카오맵) + 충전요금 섹션 제거 | pending | `projects/ev-calculator/issues/EV-017.md` |
-| EV-018 | ev-calculator | 가이드 충전규격 개편 (내차호환 제거 + 커넥터 이미지 + NACS) | pending | `projects/ev-calculator/issues/EV-018.md` |
+| EV-017 | ev-calculator | 가까운 충전소 찾기(카카오맵) | pending | `projects/ev-calculator/issues/EV-017.md` |
+| EV-018 | ev-calculator | 가이드 충전규격 개편 (내차호환 제거 + 커넥터 이미지 + NACS) | done | `projects/ev-calculator/issues/EV-018.md` |
+| EV-019 | ev-calculator | 충전요금 가이드 보강 — 환경부 휴일·시간대별 할인 안내 | done | `projects/ev-calculator/issues/EV-019.md` |

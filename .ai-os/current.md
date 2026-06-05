@@ -5,11 +5,11 @@ starter_version: 0.1.0
 canonical_state: bootstrap
 active_sprint: v0.1.0-starter
 active_project: ev-calculator
-active_issue: EV-018
+active_issue: EV-015
 gate_state: gate_passed
-next_action: EV-018 커밋 / EV-019(요금+할인) / EV-015(공유) — 사용자 선택
+next_action: 최종 커밋·푸시 (EV-019+EV-015). EV-017 보류
 failure_context: no-prior-failure
-handoff_context: EV-018 gate_passed (결제 최상단·테두리 통일 완료, 미커밋)
+handoff_context: EV-015 gate_passed (결과 공유 완료). EV-017 충전소 보류(사용자 결정)
 updated_at: 2026-06-05
 ---
 
@@ -45,6 +45,8 @@ Read this before durable work, file edits, verification, or gate claims.
 18. `projects/ev-calculator/issues/EV-011.md`
 19. `projects/ev-calculator/issues/EV-016.md`
 20. `projects/ev-calculator/issues/EV-018.md`
+21. `projects/ev-calculator/issues/EV-019.md`
+22. `projects/ev-calculator/issues/EV-015.md`
 
 ## Rule
 

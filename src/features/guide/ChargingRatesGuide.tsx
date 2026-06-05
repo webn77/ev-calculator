@@ -75,6 +75,26 @@ export default function ChargingRatesGuide() {
         </div>
       )}
 
+      {/* 환경부 시간대 할인 안내 (EV-019) */}
+      <div className="rounded-2xl border border-brand-200 bg-brand-50 p-4">
+        <div className="flex items-center gap-1.5">
+          <span aria-hidden>💡</span>
+          <span className="text-sm font-bold text-brand-800">환경부 시간대 할인</span>
+        </div>
+        <p className="mt-2 text-sm leading-relaxed text-slate-700">
+          <b>봄·가을(3~5월·9~10월) 주말·공휴일 낮 11~14시</b>에는 공공 급속충전 전력량요금이{' '}
+          <b className="text-brand-700">50% 할인</b>돼요 (kWh당 약 40~49원↓).
+        </p>
+        <ul className="mt-2 flex flex-col gap-0.5 text-[11px] text-slate-500">
+          <li>· 겨울철(11~2월)은 제외돼요.</li>
+          <li>· 2026.4.18 시행 · 공공 급속·자가소비용 충전소 대상.</li>
+          <li>· 낮 시간 태양광이 많을 때 충전을 유도하는 정책이에요.</li>
+        </ul>
+        <p className="mt-2 text-[11px] text-slate-400">
+          기준 2026.6 · 출처 기후에너지환경부. 정책은 바뀔 수 있으니 참고용으로 보세요.
+        </p>
+      </div>
+
       <p className="text-center text-[11px] text-slate-400">
         실제 요금은 사업자(환경부·민간 로밍)·회원 할인에 따라 달라집니다.
       </p>

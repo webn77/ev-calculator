@@ -1,4 +1,5 @@
-import { useMemo } from 'react'
+import { useMemo, useState } from 'react'
+import { encodeShareState } from './shareState'
 import {
   CategoryScale,
   Chart as ChartJS,
@@ -69,6 +70,33 @@ export default function Step4Result({
   const { regions } = useRegions()
   const rates = useChargeRates()
   const { amount: explicitAmount } = useLocalAmount(step3.regionId, model.id)
+  const [toast, setToast] = useState<string | null>(null)
+
+  // 현재 계산 상태를 URL에 담아 공유. 모바일은 네이티브 공유시트, 데스크탑은 클립보드 복사 폴백.
+  const onShare = async () => {
+    const url = `${window.location.origin}${window.location.pathname}?${encodeShareState(step1, step2, step3)}`
+    const shareData = {
+      title: '전기차 손익 계산 결과',
+      text: '내 전기차 전환 손익분기 결과를 확인해보세요',
+      url,
+    }
+    if (navigator.share) {
+      try {
+        await navigator.share(shareData)
+        return
+      } catch (e) {
+        // 사용자가 취소하면 조용히 종료, 그 외 실패는 클립보드로 폴백.
+        if ((e as Error).name === 'AbortError') return
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(url)
+      setToast('링크가 복사됐어요')
+    } catch {
+      setToast('링크 복사에 실패했어요')
+    }
+    window.setTimeout(() => setToast(null), 2000)
+  }
 
   const region = useMemo(
     () => regions.find((r) => r.id === step3.regionId) ?? null,
@@ -285,11 +313,25 @@ export default function Step4Result({
 
       <button
         type="button"
+        onClick={onShare}
+        className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-brand-600 py-3 text-sm font-semibold text-white transition-colors hover:bg-brand-700"
+      >
+        <span aria-hidden>🔗</span> 결과 공유하기
+      </button>
+
+      <button
+        type="button"
         onClick={onReset}
         className="rounded-xl border border-slate-300 bg-white py-3 text-sm font-semibold text-slate-600 hover:bg-slate-50"
       >
         다시 계산
       </button>
+
+      {toast && (
+        <div className="pointer-events-none fixed bottom-24 left-1/2 z-40 -translate-x-1/2 rounded-full bg-slate-900 px-4 py-2 text-sm font-medium text-white shadow-lg">
+          {toast}
+        </div>
+      )}
     </div>
   )
 }

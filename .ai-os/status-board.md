@@ -2,9 +2,9 @@
 
 Current layer: L1 Starter Bootstrap
 Current project: ev-calculator (EV)
-Current issue: EV-018 — 가이드 충전규격 개편 (내차호환 제거 + 커넥터 이미지 + NACS)
+Current issue: EV-015 — 손익계산기 결과 공유하기 (링크 + 네이티브 공유)
 Gate state: gate_passed
-Next action: EV-018 커밋 / EV-019(요금+할인) / EV-015(공유) — 사용자 선택
+Next action: 최종 커밋·푸시 (EV-019+EV-015). EV-017 보류
 
 ## PO Hierarchy
 
