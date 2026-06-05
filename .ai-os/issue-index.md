@@ -17,3 +17,5 @@
 | EV-013 | ev-calculator | 관리자 백오피스 연동 (ai-native-backoffice + Supabase) | pending | `projects/ev-calculator/issues/EV-013.md` |
 | EV-014 | ev-calculator | 입력 폼 UX 폴리시 (placeholder·숫자입력·필수안내) | pending | `projects/ev-calculator/issues/EV-014.md` |
 | EV-015 | ev-calculator | 손익계산기 결과 공유하기 (링크 + 네이티브 공유) | pending | `projects/ev-calculator/issues/EV-015.md` |
+| EV-016 | ev-calculator | 지역 보조금 기반 대화형 전기차 추천 | pending | `projects/ev-calculator/issues/EV-016.md` |
+| EV-017 | ev-calculator | 가까운 충전소 찾기(카카오맵) + 충전요금 섹션 제거 | pending | `projects/ev-calculator/issues/EV-017.md` |

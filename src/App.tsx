@@ -1,6 +1,7 @@
 import { Routes, Route } from 'react-router-dom'
 import TabBar from './components/TabBar'
 import HomePage from './routes/HomePage'
+import RecommendPage from './routes/RecommendPage'
 import CalculatorPage from './routes/CalculatorPage'
 import GuidePage from './routes/GuidePage'
 
@@ -17,6 +18,7 @@ export default function App() {
         <main className="flex-1 overflow-y-auto pb-24">
           <Routes>
             <Route path="/" element={<HomePage />} />
+            <Route path="/recommend" element={<RecommendPage />} />
             <Route path="/calculator" element={<CalculatorPage />} />
             <Route path="/guide" element={<GuidePage />} />
           </Routes>

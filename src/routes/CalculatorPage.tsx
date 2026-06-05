@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
+import { useSearchParams } from 'react-router-dom'
 import StepIndicator from '../features/calculator/StepIndicator'
 import Step1CurrentVehicle from '../features/calculator/Step1CurrentVehicle'
 import Step2SelectEv from '../features/calculator/Step2SelectEv'
@@ -16,10 +17,12 @@ import {
   isStep1Valid,
   isStep2Valid,
   isStep3Valid,
+  VEHICLE_CATEGORIES,
   type EvModel,
   type Step1Inputs,
   type Step2Inputs,
   type Step3Inputs,
+  type VehicleCategory,
 } from '../features/calculator/model'
 
 /**
@@ -35,6 +38,23 @@ export default function CalculatorPage() {
   // STEP2에서 선택·복원된 EV 모델(검증·이후 STEP 계산용).
   const [evModel, setEvModel] = useState<EvModel | null>(null)
   const topRef = useRef<HTMLDivElement>(null)
+  const [searchParams] = useSearchParams()
+
+  // 추천(EV-016)에서 "이 차로 계산하기"로 들어오면 차종·모델을 STEP2에 미리 채운다.
+  // 사용자는 STEP1(현재차량)부터 입력하고, STEP2에 도달하면 추천 차량이 이미 선택돼 있다.
+  useEffect(() => {
+    const modelIdStr = searchParams.get('modelId')
+    const categoryStr = searchParams.get('category')
+    if (!modelIdStr) return
+    const modelId = Number(modelIdStr)
+    if (!Number.isFinite(modelId)) return
+    const category = (VEHICLE_CATEGORIES as string[]).includes(categoryStr ?? '')
+      ? (categoryStr as VehicleCategory)
+      : 'passenger'
+    setStep2({ category, selectedModelId: modelId, manualMsrpManwon: 0 })
+    // 마운트 시 1회만.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [])
 
   // 스텝 전환 시 스크롤을 맨 위로 리셋(화면이 위아래로 튀는 현상 방지).
   // 문서·내부 스크롤 컨테이너 양쪽을 모두 리셋해 어떤 레이아웃에서도 동작하게 한다.

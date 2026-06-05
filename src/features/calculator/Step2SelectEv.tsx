@@ -53,10 +53,13 @@ export default function Step2SelectEv({ value, onChange, onModelResolved }: Prop
   // 모델 셀렉트 touched — 브랜드 선택 후 모델 미선택이면 인라인 안내.
   const [modelTouched, setModelTouched] = useState(false)
 
-  // 외부에서 모델이 복원되면(스텝 왕복) 브랜드도 동기화한다.
+  // 외부에서 모델이 복원되면(스텝 왕복·추천 프리셀렉트) 브랜드를 동기화하고
+  // 부모에 모델을 알려 검증·이후 STEP 계산에 쓰이게 한다.
   useEffect(() => {
-    if (selected && selected.brand !== activeBrand) setActiveBrand(selected.brand)
-  }, [selected, activeBrand])
+    if (!selected) return
+    if (selected.brand !== activeBrand) setActiveBrand(selected.brand)
+    onModelResolved(selected)
+  }, [selected, activeBrand, onModelResolved])
 
   const changeCategory = (category: VehicleCategory) => {
     if (category === value.category) return

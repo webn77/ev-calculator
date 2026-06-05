@@ -8,8 +8,9 @@ type Tab = {
 
 const TABS: Tab[] = [
   { to: '/', label: '홈', icon: '🏠' },
+  { to: '/recommend', label: '추천', icon: '🎯' },
   { to: '/calculator', label: '계산기', icon: '🧮' },
-  { to: '/guide', label: '입문가이드', icon: '📘' },
+  { to: '/guide', label: '가이드', icon: '📘' },
 ]
 
 /**

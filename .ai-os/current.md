@@ -5,12 +5,12 @@ starter_version: 0.1.0
 canonical_state: bootstrap
 active_sprint: v0.1.0-starter
 active_project: ev-calculator
-active_issue: EV-011
+active_issue: EV-016
 gate_state: gate_passed
-next_action: EV-011 실행 준비
+next_action: EV-015(결과 공유) 또는 EV-018(가이드 개편) 착수 — 사용자 선택 대기
 failure_context: no-prior-failure
-handoff_context: first-session
-updated_at: 2026-06-04
+handoff_context: EV-016 gate_passed (추천 + 보정 다수 완료, 미커밋)
+updated_at: 2026-06-05
 ---
 
 # Current Work Surface
@@ -43,6 +43,7 @@ Read this before durable work, file edits, verification, or gate claims.
 16. `projects/ev-calculator/issues/EV-009.md`
 17. `projects/ev-calculator/issues/EV-014.md`
 18. `projects/ev-calculator/issues/EV-011.md`
+19. `projects/ev-calculator/issues/EV-016.md`
 
 ## Rule
 

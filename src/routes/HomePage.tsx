@@ -21,16 +21,23 @@ export default function HomePage() {
         <p className="mt-2 text-sm text-white/80">
           보조금부터 손익분기점까지 한 번에
         </p>
-        {/* TODO(이미지): 히어로 일러스트(전기차/충전) — 사용자 제공 이미지로 교체 */}
-        <div
-          className="mt-5 flex h-28 items-center justify-center rounded-xl bg-white/10 text-5xl"
-          aria-hidden
-        >
-          🚗⚡
-        </div>
+        {/* 히어로 일러스트(전기차·충전·계산) */}
+        <img
+          src="/hero-ev.png"
+          alt="전기차와 충전기, 비용 계산 일러스트"
+          className="mt-5 w-full rounded-xl bg-white"
+        />
       </section>
 
       {/* 바로가기 카드 */}
+      <ShortcutCard
+        to="/recommend"
+        icon="🎯"
+        title="전기차 추천"
+        description="몇 가지 질문에 답하면 사는 지역 보조금까지 따져 추천"
+        cta="추천받기"
+        variant="primary"
+      />
       <ShortcutCard
         to="/calculator"
         icon="💰"
