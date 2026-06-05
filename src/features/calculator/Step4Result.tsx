@@ -73,13 +73,16 @@ export default function Step4Result({
   const [toast, setToast] = useState<string | null>(null)
 
   // 현재 계산 상태를 URL에 담아 공유. 모바일은 네이티브 공유시트, 데스크탑은 클립보드 복사 폴백.
+  // 공유 메시지에 결과 숫자(손익분기·월 절감)를 담아 클릭 전에도 핵심이 보이게 한다.
   const onShare = async () => {
     const url = `${window.location.origin}${window.location.pathname}?${encodeShareState(step1, step2, step3)}`
-    const shareData = {
-      title: '전기차 손익 계산 결과',
-      text: '내 전기차 전환 손익분기 결과를 확인해보세요',
-      url,
-    }
+    const carName = `${model.brand} ${model.modelName}`
+    const resultLine =
+      months != null
+        ? `${formatMonths(months)} 뒤 손익분기 · 월 ${formatWon(monthlySaving)} 절감`
+        : `현재차보다 월 ${formatWon(Math.abs(monthlySaving))} 더 들어 회수 어려움`
+    const text = `🚗⚡ ${carName} 전환 손익\n${resultLine}`
+    const shareData = { title: '전기차 손익 계산 결과', text, url }
     if (navigator.share) {
       try {
         await navigator.share(shareData)
@@ -90,8 +93,8 @@ export default function Step4Result({
       }
     }
     try {
-      await navigator.clipboard.writeText(url)
-      setToast('링크가 복사됐어요')
+      await navigator.clipboard.writeText(`${text}\n${url}`)
+      setToast('결과·링크가 복사됐어요')
     } catch {
       setToast('링크 복사에 실패했어요')
     }

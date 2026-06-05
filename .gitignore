@@ -24,3 +24,19 @@ release/*/
 # 임시 작업 파일 (데이터 생성 스크립트·로그 추출)
 scratch/
 scratch_log_extract.txt
+
+# POKit2 개발 하네스 — 앱과 무관(배포 안 됨). 로컬에서만 사용, 공개 repo 제외.
+/.ai-os/
+/projects/
+/scripts/
+/pokit.config.yaml
+/.claude/
+/.agents/
+/.codex/
+/artifacts/
+/AGENTS.md
+/ANTIGRAVITY.md
+/CLAUDE.md
+/docs/onboarding/
+/tests/pokit-doctor-binding.test.mjs
+/tests/starter-smoke.test.mjs
