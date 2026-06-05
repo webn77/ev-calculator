@@ -1,43 +1,6 @@
 import { useEffect, useState } from 'react'
 import { supabase } from '../../lib/supabase'
-import type { ChargingType, ElectricityRate } from './model'
-
-type ChargingTypeRow = { id: number; type_name: string; description: string | null }
-
-/** 충전 타입 목록(charging_types)을 한 번 조회한다. (EV-008) */
-export function useChargingTypes() {
-  const [types, setTypes] = useState<ChargingType[]>([])
-  const [loading, setLoading] = useState(true)
-  const [error, setError] = useState<string | null>(null)
-
-  useEffect(() => {
-    let alive = true
-    supabase
-      .from('charging_types')
-      .select('id, type_name, description')
-      .order('id')
-      .then(({ data, error }) => {
-        if (!alive) return
-        if (error) {
-          setError(error.message)
-        } else if (data) {
-          setTypes(
-            (data as ChargingTypeRow[]).map((r) => ({
-              id: r.id,
-              typeName: r.type_name,
-              description: r.description ?? '',
-            })),
-          )
-        }
-        setLoading(false)
-      })
-    return () => {
-      alive = false
-    }
-  }, [])
-
-  return { types, loading, error }
-}
+import type { ElectricityRate } from './model'
 
 type RateRow = { id: number; charger_speed: string; rate_per_kwh: number | string; provider: string | null }
 

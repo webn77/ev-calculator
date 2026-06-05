@@ -8,4 +8,4 @@ projects:
   - key: ev-calculator
     name: EV 손익 계산기 & 입문 가이드
     namespace: EV
-    next_number: 16
+    next_number: 19
